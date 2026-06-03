@@ -1,0 +1,17 @@
+# 1. Dependency folders (Inhe bilkul nahi bhejenge, ye bohot heavy hote hain)
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# 2. Environment Variables (Isme aapke MongoDB ka password hota hai, ise secret rakhna hai)
+.env
+backend/.env
+
+# 3. Production build (Jab app deploy karenge tab bnega, abhi zarurat nahi hai)
+frontend/build/
+frontend/dist/
+
+# 4. System files (Faltu ki OS files jo system khud bana deta hai)
+.DS_Store
+Thumbs.db
+.vscode/
